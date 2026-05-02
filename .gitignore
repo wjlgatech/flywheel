@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.env
+.tox/
+.coverage
+htmlcov/
+*.swp
+.DS_Store
+
+# flywheel writes its registry here
+versions/
+sandboxes/
